@@ -1,4 +1,4 @@
-# Personal Expenses Analysis.
+# Personal Expenses Analysis
 
 ## Description
 This project analyzes personal expense data using Python and pandas.
