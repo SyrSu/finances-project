@@ -1,27 +1,40 @@
 # Personal Expenses Analysis.
 
 ## Description
-This project analyzes personal spendings.
-The goal is to understand the spending patterns and identify where and when money is usually spent.
+This project analyzes personal expense data using Python and pandas.
+The goal is to understand how spending behavior changes across
+days of the week and different types of expenses.
 
 ## Data
-The dataset contains personal expense records
-Columns: Date, Time, Item, Category, Amount, day.
-If item contains both food and drink it's classified as food.
+Input data is stored in `myExpenses1.csv` and contains the following columns:
 
-## Questions for the Analysis:
--How much money spend on different types of food?
--Which day of the week money is spend the most? 
--Are there any patterns related to the day and time of spending?
+- Date
+- Time
+- Item
+- Amount
+- day (day of the week)
 
-# Analysis steps
--Data clearing and Preprocessing
--Feature Engineering
--Analysis of average spending by weekday
--Analysis of transaction frequency by weekday
+During data preparation, an additional column `ExpenseType`
+is created based on the item description:
+Food, Drink, Util, Other.
 
-# Key Insights
--Wednesday contains high number of purchases, mainly driven by low-cost products.
--Sunday stands out with the highest average spending despite a lower number of purchases, indicating rare but expensive expenses.
--Tuesday shows the lowest number of spending, however spending amount a little higher than average.
--Spending behaviour differs significantly between weekdays and weekends.
+## What the Project Does
+The analysis focuses on:
+- counting how many expenses happen on each day
+- calculating average spending per day
+- analyzing spending by day and expense type
+- comparing frequency vs average cost of expenses
+
+## How to Run
+Run the main analysis script:
+
+## Key Findings
+
+- Wednesday has the highest number of transactions but relatively low average spending.
+- Tuesday has fewer transactions but a higher average expense.
+- Sunday has the highest average spending, suggesting rare but expensive purchases.
+
+## Technologies
+
+- Python
+- Pandas
